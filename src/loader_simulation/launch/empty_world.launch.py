@@ -73,7 +73,23 @@ def generate_launch_description():
         remappings=[('/diff_drive_controller/cmd_vel', '/cmd_vel')],
         output='screen'
     )
-
+    joy_node = Node(
+        package='joy',
+        executable='joy_node',
+        parameters=[{'dev': '/dev/input/js0', 'deadzone': 0.05}],
+        output='screen'
+    )
+    
+    teleop_node = Node(
+        package='teleop_twist_joy',
+        executable='teleop_node',
+        name='teleop_twist_joy',
+        parameters=[os.path.join(pkg_simulation, 'config', 'joy_config.yaml')],
+        remappings=[('cmd_vel', 'diff_drive_controller/cmd_vel_unstamped')],
+        output='screen'
+    )
+    
+    
     return LaunchDescription([
         gazebo_model_path,
         gazebo_resource_path,
@@ -82,5 +98,7 @@ def generate_launch_description():
         robot_state_publisher,
         spawn_entity,
         spawn_joint_state_broadcaster,
-        spawn_diff_drive_controller
+        spawn_diff_drive_controller,
+        joy_node,
+        teleop_node
     ])

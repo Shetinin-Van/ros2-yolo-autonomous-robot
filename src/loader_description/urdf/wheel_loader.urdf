@@ -19,42 +19,42 @@
     </inertial>
     <visual name="rear_frame">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/rear_frame.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/rear_frame.dae"/></geometry>
       <material name="frame_green"/>
     </visual>
     <visual name="cab_body">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/cab_body.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/cab_body.dae"/></geometry>
       <material name="cab_green"/>
     </visual>
     <visual name="cab_glass">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/cab_glass.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/cab_glass.dae"/></geometry>
       <material name="glass"/>
     </visual>
     <visual name="cab_base">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/cab_base.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/cab_base.dae"/></geometry>
       <material name="steel"/>
     </visual>
     <visual name="rear_hinge_lugs">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/rear_hinge_lugs.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/rear_hinge_lugs.dae"/></geometry>
       <material name="frame_green"/>
     </visual>
     <visual name="hinge_pin">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/hinge_pin.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/hinge_pin.dae"/></geometry>
       <material name="steel"/>
     </visual>
     <visual name="fender_rr">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/fender_rr.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/fender_rr.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <visual name="fender_rl">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/fender_rl.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/fender_rl.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <collision name="rear_frame_collision">
@@ -74,32 +74,32 @@
     </inertial>
     <visual name="front_frame">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/front_frame.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/front_frame.dae"/></geometry>
       <material name="frame_green"/>
     </visual>
     <visual name="front_plate">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/front_plate.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/front_plate.dae"/></geometry>
       <material name="steel"/>
     </visual>
     <visual name="front_hinge_lugs">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/front_hinge_lugs.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/front_hinge_lugs.dae"/></geometry>
       <material name="frame_green"/>
     </visual>
     <visual name="hinge_bushing">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/hinge_bushing.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/hinge_bushing.dae"/></geometry>
       <material name="steel"/>
     </visual>
     <visual name="fender_fr">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/fender_fr.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/fender_fr.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <visual name="fender_fl">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/fender_fl.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/fender_fl.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <collision name="front_frame_collision">
@@ -115,7 +115,7 @@
     </inertial>
     <visual name="wheel">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_left.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_left.dae"/></geometry>
       <material name="tire_black"/>
     </visual>
     <collision name="tire">
@@ -131,7 +131,7 @@
     </inertial>
     <visual name="wheel">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_right.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_right.dae"/></geometry>
       <material name="tire_black"/>
     </visual>
     <collision name="tire">
@@ -147,7 +147,7 @@
     </inertial>
     <visual name="wheel">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_left.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_left.dae"/></geometry>
       <material name="tire_black"/>
     </visual>
     <collision name="tire">
@@ -163,7 +163,7 @@
     </inertial>
     <visual name="wheel">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_right.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/wheel_right.dae"/></geometry>
       <material name="tire_black"/>
     </visual>
     <collision name="tire">
@@ -171,7 +171,6 @@
       <geometry><cylinder radius="0.196892" length="0.169728"/></geometry>
     </collision>
   </link>
-  <!-- both lift arms are ONE rigid link (they are rigidly tied by the bucket and the cross beam in reality): one joint, bucket hangs on both arms -->
   <link name="lift_arm_link">
     <inertial>
       <origin xyz="0.614868 0 -0.063575" rpy="0 0 0"/>
@@ -180,12 +179,12 @@
     </inertial>
     <visual name="left_lift_arm">
       <origin xyz="0 0.51456 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/left_lift_arm.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/left_lift_arm.dae"/></geometry>
       <material name="arm_dark"/>
     </visual>
     <visual name="right_lift_arm">
       <origin xyz="0 -0.51456 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/right_lift_arm.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/right_lift_arm.dae"/></geometry>
       <material name="arm_dark"/>
     </visual>
     <collision name="left_col0"><origin xyz="0 0.51456 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_left_col0.stl"/></geometry></collision>
@@ -209,7 +208,7 @@
     </inertial>
     <visual name="bucket">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/bucket.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/bucket.dae"/></geometry>
       <material name="arm_dark"/>
     </visual>
     <collision name="mid0">
@@ -237,17 +236,17 @@
     </inertial>
     <visual name="camera_depth_body">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/camera_depth_body.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/camera_depth_body.dae"/></geometry>
       <material name="camera_dark"/>
     </visual>
     <visual name="camera_depth_optics">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/camera_depth_optics.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/camera_depth_optics.dae"/></geometry>
       <material name="camera_glass"/>
     </visual>
     <visual name="camera_mount">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/camera_mount.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/camera_mount.dae"/></geometry>
       <material name="steel"/>
     </visual>
   </link>
@@ -308,7 +307,7 @@
   <joint name="camera_joint" type="fixed">
     <parent link="base_link"/>
     <child link="camera_link"/>
-    <origin xyz="0.15118 0 1.256902" rpy="0 0.12 0"/>
+    <origin xyz="0.15118 0 1.256902" rpy="0 0 0"/>
   </joint>
   <joint name="camera_optical_joint" type="fixed">
     <parent link="camera_link"/>
@@ -316,23 +315,21 @@
     <origin xyz="0 0 0" rpy="-1.570796 0 -1.570796"/>
   </joint>
   <material name="lidar_grey"><color rgba="0.15 0.16 0.18 1"/></material>
-  <!-- ================= sensors (rear frame = base_link, so all of them move with the cab; see docs/SENSORS.md) ================= -->
-  <!-- 2D LiDAR: scan plane 1.375 m above base_link (1.57 m above ground) = above the cab roof (1.275) and the camera top (1.302) -> 360 deg free view -->
   <link name="lidar_link">
     <inertial><origin xyz="0 0 -0.04657" rpy="0 0 0"/><mass value="0.25"/><inertia ixx="0.000763" ixy="0" ixz="0" iyy="0.000763" iyz="0" izz="0.000205"/></inertial>
     <visual name="lidar_base">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_base.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_base.dae"/></geometry>
       <material name="lidar_grey"/>
     </visual>
     <visual name="lidar_head">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_head.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_head.dae"/></geometry>
       <material name="lidar_black"/>
     </visual>
     <visual name="lidar_mount">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_mount.stl"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_mount.dae"/></geometry>
       <material name="steel"/>
     </visual>
   </link>
@@ -341,7 +338,6 @@
     <child link="lidar_link"/>
     <origin xyz="-0.15 0 1.375" rpy="0 0 0"/>
   </joint>
-  <!-- IMU in the rear frame near the axle line (rigid, near the centre of the vehicle) -->
   <link name="imu_link">
     <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="0.05"/><inertia ixx="0.00001" ixy="0" ixz="0" iyy="0.00001" iyz="0" izz="0.00001"/></inertial>
   </link>
