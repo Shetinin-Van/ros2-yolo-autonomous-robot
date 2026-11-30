@@ -11,7 +11,7 @@
         <geometry>
           <plane>
             <normal>0 0 1</normal>
-            <size>160 120</size>
+            <size>100 75</size>
           </plane>
         </geometry>
 

@@ -1,8 +1,8 @@
 teleop_twist_joy:
   ros__parameters:
-    axis_linear.x: 0
+    axis_linear.x: 1
     scale_linear.x: 1.5
-    axis_angular.yaw: 1
+    axis_angular.yaw: 0
     scale_angular.yaw: 1.0
     
     require_enable_button: true
