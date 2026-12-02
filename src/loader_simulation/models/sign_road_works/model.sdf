@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="sign_road_works">
+    <static>true</static>
+    <link name="link">
+      <collision name="post"><pose>0 0 1.000 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>2.0</length></cylinder></geometry></collision>
+      <collision name="foot"><pose>0 0 0.0125 0 0 0</pose><geometry><cylinder><radius>0.15</radius><length>0.025</length></cylinder></geometry></collision>
+      <collision name="plate"><pose>0.0510 0 1.608 0 0 0</pose><geometry><box><size>0.0120 0.950 0.850</size></box></geometry></collision>
+      <visual name="foot"><geometry><mesh><uri>model://sign_road_works/meshes/foot.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="post"><geometry><mesh><uri>model://sign_road_works/meshes/post.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="clamps"><geometry><mesh><uri>model://sign_road_works/meshes/clamps.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="plate_back"><geometry><mesh><uri>model://sign_road_works/meshes/plate_back.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="plate_face"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_road_works/meshes/plate_face.dae</uri></mesh></geometry></visual>
+    </link>
+  </model>
+</sdf>
