@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <sdf version="1.6">
   <model name="sign_rockfall">
     <static>true</static>
@@ -10,7 +10,6 @@
       <visual name="post"><geometry><mesh><uri>model://sign_rockfall/meshes/post.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
       <visual name="clamps"><geometry><mesh><uri>model://sign_rockfall/meshes/clamps.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
       <visual name="plate_back"><geometry><mesh><uri>model://sign_rockfall/meshes/plate_back.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
-      <visual name="plate_face"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_rockfall/meshes/plate_face.dae</uri></mesh></geometry></visual>
-    </link>
+      <visual name="face_red"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_rockfall/meshes/rockfall_red.stl</uri></mesh></geometry><material><ambient>0.85 0.0 0.03 1</ambient><diffuse>0.85 0.0 0.03 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual><visual name="face_white"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_rockfall/meshes/rockfall_white.stl</uri></mesh></geometry><material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><emissive>0.35 0.35 0.35 1</emissive></material></visual><visual name="face_black"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_rockfall/meshes/rockfall_black.stl</uri></mesh></geometry><material><ambient>0.015 0.015 0.015 1</ambient><diffuse>0.015 0.015 0.015 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual></link>
   </model>
 </sdf>
