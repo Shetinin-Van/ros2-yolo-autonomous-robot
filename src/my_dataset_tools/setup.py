@@ -20,7 +20,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'random_spawner = my_dataset_tools.random_spawner:main'
+            'random_spawner = my_dataset_tools.random_spawner:main',
+            'camera_viewer = my_dataset_tools.camera_viewer:main',
         ],
     },
 )
