@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0"?>
 <sdf version="1.6">
   <model name="sign_road_works_mirrored">
     <static>true</static>
     <link name="link">
       <collision name="post"><pose>0 0 1.000 0 0 0</pose><geometry><cylinder><radius>0.04</radius><length>2.0</length></cylinder></geometry></collision>
       <collision name="foot"><pose>0 0 0.0125 0 0 0</pose><geometry><cylinder><radius>0.15</radius><length>0.025</length></cylinder></geometry></collision>
-      <collision name="plate"><pose>0.0510 0 1.608 0 0 0</pose><geometry><box><size>0.0120 0.950 0.850</size></box></geometry></collision>
-      <visual name="foot"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/foot.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
-      <visual name="post"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/post.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
-      <visual name="clamps"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/clamps.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
-      <visual name="plate_back"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/plate_back.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
-      <visual name="face_red"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/road_works_red.stl</uri></mesh></geometry><material><ambient>0.85 0.0 0.03 1</ambient><diffuse>0.85 0.0 0.03 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual><visual name="face_white"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/road_works_white.stl</uri></mesh></geometry><material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><emissive>0.35 0.35 0.35 1</emissive></material></visual><visual name="face_black"><pose>0 0 1.500 0 0 0</pose><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/road_works_black.stl</uri></mesh></geometry><material><ambient>0.015 0.015 0.015 1</ambient><diffuse>0.015 0.015 0.015 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual></link>
+      <collision name="plate"><pose>0.0510 0 1.6195 0 0 0</pose><geometry><box><size>0.0120 0.899 0.788</size></box></geometry></collision>
+      <visual name="m0"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/m0.stl</uri></mesh></geometry><material><ambient>0.416 0.432 0.448 1</ambient><diffuse>0.520 0.540 0.560 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="m1"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/m1.stl</uri></mesh></geometry><material><ambient>0.752 0.752 0.736 1</ambient><diffuse>0.940 0.940 0.920 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="m2"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/m2.stl</uri></mesh></geometry><material><ambient>0.640 0.040 0.048 1</ambient><diffuse>0.800 0.050 0.060 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <visual name="m3"><geometry><mesh><uri>model://sign_road_works_mirrored/meshes/m3.stl</uri></mesh></geometry><material><ambient>0.032 0.032 0.040 1</ambient><diffuse>0.040 0.040 0.050 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+    </link>
   </model>
 </sdf>

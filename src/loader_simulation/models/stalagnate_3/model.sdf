@@ -1,10 +1,27 @@
-<?xml version="1.0"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <sdf version="1.6">
   <model name="stalagnate_3">
     <static>true</static>
     <link name="link">
-      <collision name="c0"><geometry><mesh><uri>model://stalagnate_3/meshes/p0.stl</uri></mesh></geometry></collision>
-      <visual name="p0"><pose>0.0000 0.0000 0.0000 0 0 0.0000</pose><geometry><mesh><uri>model://stalagnate_3/meshes/p0.stl</uri></mesh></geometry><material><ambient>0.544 0.504 0.440 1</ambient><diffuse>0.680 0.630 0.550 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
+      <collision name="c0">
+        <geometry>
+          <mesh>
+            <uri>model://stalagnate_3/meshes/p0.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name="v0">
+        <geometry>
+          <mesh>
+            <uri>model://stalagnate_3/meshes/v0.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.544 0.504 0.440 1</ambient>
+          <diffuse>0.680 0.630 0.550 1</diffuse>
+          <specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
     </link>
   </model>
 </sdf>
