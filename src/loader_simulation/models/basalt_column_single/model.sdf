@@ -3,13 +3,7 @@
   <model name="basalt_column_single">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://basalt_column_single/meshes/c0.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c0_0"><pose>0.0028 -0.0006 0.7585 -0.0080 0.0051 -0.2422</pose><geometry><cylinder><radius>0.4530</radius><length>1.5247</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>

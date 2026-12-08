@@ -3,13 +3,7 @@
   <model name="slope_side_8deg">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://slope_side_8deg/meshes/collision_surface.stl</uri>
-          </mesh>
-        </geometry>
-        <surface>
+      <collision name="c0_0"><pose>-2.7063 0.0053 -0.2648 0.0157 -0.1410 -0.0022</pose><geometry><box><size>0.5152 4.0017 0.6000</size></box></geometry><surface>
           <friction>
             <ode>
               <mu>0.8</mu>
@@ -22,8 +16,150 @@
               <kd>100</kd>
             </ode>
           </contact>
-        </surface>
-      </collision>
+        </surface></collision><collision name="c0_1"><pose>-2.1717 0.0250 -0.1479 0.0725 -0.2631 -0.0189</pose><geometry><box><size>0.5531 4.0192 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_2"><pose>-1.7085 0.0407 -0.0444 0.1254 -0.1425 -0.0179</pose><geometry><box><size>0.5156 4.0386 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_3"><pose>-1.2497 0.0418 -0.0156 0.1394 -0.0010 -0.0001</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_4"><pose>-0.7500 0.0417 -0.0155 0.1393 0.0000 0.0000</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_5"><pose>-0.2500 0.0417 -0.0155 0.1393 0.0000 0.0000</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_6"><pose>0.2500 0.0417 -0.0155 0.1393 -0.0000 -0.0000</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_7"><pose>0.7500 0.0417 -0.0155 0.1393 0.0000 0.0000</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_8"><pose>1.2497 0.0418 -0.0156 0.1394 0.0010 0.0001</pose><geometry><box><size>0.5000 4.0390 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_9"><pose>1.7085 0.0407 -0.0444 0.1254 0.1425 0.0179</pose><geometry><box><size>0.5156 4.0386 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_10"><pose>2.1717 0.0250 -0.1479 0.0725 0.2631 0.0189</pose><geometry><box><size>0.5531 4.0192 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision><collision name="c0_11"><pose>2.7063 0.0053 -0.2648 0.0157 0.1410 0.0022</pose><geometry><box><size>0.5152 4.0017 0.6000</size></box></geometry><surface>
+          <friction>
+            <ode>
+              <mu>0.8</mu>
+              <mu2>0.8</mu2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <kp>1e+06</kp>
+              <kd>100</kd>
+            </ode>
+          </contact>
+        </surface></collision>
       <visual name="v0">
         <geometry>
           <mesh>

@@ -3,13 +3,7 @@
   <model name="cave_boulder_1">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://cave_boulder_1/meshes/body.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c0_0"><pose>-0.0190 0.0210 0.1061 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.5267</radius><length>0.2043</length></cylinder></geometry></collision><collision name="c0_1"><pose>0.0127 0.0274 0.3104 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.5861</radius><length>0.2043</length></cylinder></geometry></collision><collision name="c0_2"><pose>0.0066 0.0269 0.5147 0.0000 -0.0000 0.1728</pose><geometry><box><size>1.1159 0.8460 0.2043</size></box></geometry></collision><collision name="c0_3"><pose>-0.0117 -0.0116 0.7189 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.3780</radius><length>0.2043</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>

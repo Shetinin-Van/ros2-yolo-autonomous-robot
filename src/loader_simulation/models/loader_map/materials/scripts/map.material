@@ -9,8 +9,9 @@ material LoaderMap/Track
       
       texture_unit
       {
-        texture loader_polygon_v13_texture.png
-        filtering trilinear
+        texture loader_polygon_v17_texture.png
+        filtering anisotropic
+        max_anisotropy 16
       }
     }
   }

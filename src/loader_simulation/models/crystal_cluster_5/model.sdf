@@ -3,13 +3,7 @@
   <model name="crystal_cluster_5">
     <static>true</static>
     <link name="link">
-      <collision name="c">
-        <geometry>
-          <mesh>
-            <uri>model://crystal_cluster_5/meshes/collision.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c_0"><pose>-0.4974 -0.1063 0.2351 1.9687 -0.9504 1.2181</pose><geometry><cylinder><radius>0.0258</radius><length>0.2910</length></cylinder></geometry></collision><collision name="c_1"><pose>-0.5541 -0.0424 0.2664 2.7556 0.1062 2.3124</pose><geometry><cylinder><radius>0.0345</radius><length>0.2435</length></cylinder></geometry></collision><collision name="c_2"><pose>-0.2911 -0.1266 0.0332 0.0000 -0.0000 -0.4888</pose><geometry><box><size>0.4632 0.3425 0.0585</size></box></geometry></collision><collision name="c_3"><pose>-0.2953 -0.1266 0.0917 0.0000 -0.0000 -0.4309</pose><geometry><box><size>0.4672 0.3521 0.0585</size></box></geometry></collision><collision name="c_4"><pose>-0.3202 -0.1347 0.1501 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1995</radius><length>0.0585</length></cylinder></geometry></collision><collision name="c_5"><pose>-0.3152 -0.1364 0.2086 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1257</radius><length>0.0585</length></cylinder></geometry></collision><collision name="c_6"><pose>-0.4564 0.2042 0.2836 1.0295 -0.1594 -1.5975</pose><geometry><cylinder><radius>0.0302</radius><length>0.3181</length></cylinder></geometry></collision><collision name="c_7"><pose>-0.4990 -0.1765 0.2854 0.7424 -0.2769 -1.1978</pose><geometry><cylinder><radius>0.0346</radius><length>0.2350</length></cylinder></geometry></collision><collision name="c_8"><pose>-0.4766 0.1673 0.2225 -0.0109 0.6926 2.9797</pose><geometry><cylinder><radius>0.0248</radius><length>0.2981</length></cylinder></geometry></collision><collision name="c_9"><pose>-0.4189 -0.0565 0.5290 -0.0360 -0.0987 0.5578</pose><geometry><cylinder><radius>0.0646</radius><length>0.6606</length></cylinder></geometry></collision><collision name="c_10"><pose>-0.4321 -0.3191 0.2449 -0.8160 -0.3318 1.5284</pose><geometry><cylinder><radius>0.0193</radius><length>0.1334</length></cylinder></geometry></collision><collision name="c_11"><pose>-0.3918 0.2752 0.3695 -0.0109 -0.0395 0.9166</pose><geometry><cylinder><radius>0.0618</radius><length>0.5405</length></cylinder></geometry></collision><collision name="c_12"><pose>-0.3450 0.1873 0.5226 0.1690 0.0430 -2.0829</pose><geometry><cylinder><radius>0.0549</radius><length>0.6495</length></cylinder></geometry></collision><collision name="c_13"><pose>-0.3966 0.2780 0.2522 -3.1170 -0.3549 -1.2489</pose><geometry><cylinder><radius>0.0234</radius><length>0.3250</length></cylinder></geometry></collision><collision name="c_14"><pose>-0.3225 -0.1571 0.5893 3.0724 -0.0395 0.9899</pose><geometry><cylinder><radius>0.0622</radius><length>0.7757</length></cylinder></geometry></collision><collision name="c_15"><pose>-0.2774 -0.2328 0.6436 0.1729 -0.0707 -1.6484</pose><geometry><cylinder><radius>0.0605</radius><length>0.8981</length></cylinder></geometry></collision><collision name="c_16"><pose>-0.3595 0.3285 0.1903 -0.1710 0.2748 1.8057</pose><geometry><cylinder><radius>0.0225</radius><length>0.1913</length></cylinder></geometry></collision><collision name="c_17"><pose>-0.2713 0.0437 0.5859 0.1249 -0.1370 -0.4809</pose><geometry><cylinder><radius>0.0624</radius><length>0.7797</length></cylinder></geometry></collision><collision name="c_18"><pose>-0.3352 -0.2531 0.2315 0.9826 0.6839 -0.8979</pose><geometry><cylinder><radius>0.0329</radius><length>0.1434</length></cylinder></geometry></collision><collision name="c_19"><pose>-0.3229 0.1889 0.2985 0.5425 -0.0104 -1.7585</pose><geometry><cylinder><radius>0.0173</radius><length>0.2258</length></cylinder></geometry></collision><collision name="c_20"><pose>-0.0287 0.0014 0.0397 0.0000 -0.0000 -0.2248</pose><geometry><box><size>0.5955 0.4646 0.0713</size></box></geometry></collision><collision name="c_21"><pose>-0.0093 0.0005 0.1110 0.0000 -0.0000 2.8059</pose><geometry><box><size>0.5982 0.4468 0.0713</size></box></geometry></collision><collision name="c_22"><pose>0.0062 0.0154 0.1824 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.2420</radius><length>0.0713</length></cylinder></geometry></collision><collision name="c_23"><pose>0.0125 0.0170 0.2537 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1262</radius><length>0.0713</length></cylinder></geometry></collision><collision name="c_24"><pose>-0.2766 -0.2436 0.2192 -2.0586 1.2679 -0.9444</pose><geometry><cylinder><radius>0.0273</radius><length>0.2397</length></cylinder></geometry></collision><collision name="c_25"><pose>-0.2153 -0.2570 0.2474 2.0856 -0.7689 1.8311</pose><geometry><cylinder><radius>0.0318</radius><length>0.2883</length></cylinder></geometry></collision><collision name="c_26"><pose>-0.2675 -0.0201 0.2602 -0.1275 -0.2482 0.9794</pose><geometry><cylinder><radius>0.0263</radius><length>0.1223</length></cylinder></geometry></collision><collision name="c_27"><pose>-0.2044 0.3474 0.3182 -0.7919 -0.3758 0.2087</pose><geometry><cylinder><radius>0.0315</radius><length>0.3259</length></cylinder></geometry></collision><collision name="c_28"><pose>-0.2242 0.0995 0.2930 2.7494 -0.2793 0.6182</pose><geometry><cylinder><radius>0.0262</radius><length>0.1945</length></cylinder></geometry></collision><collision name="c_29"><pose>-0.1634 -0.1448 0.3439 -0.7019 -0.2702 1.9734</pose><geometry><cylinder><radius>0.0319</radius><length>0.2469</length></cylinder></geometry></collision><collision name="c_30"><pose>-0.1783 0.2503 0.2514 -1.0262 0.2713 0.5863</pose><geometry><cylinder><radius>0.0257</radius><length>0.1597</length></cylinder></geometry></collision><collision name="c_31"><pose>-0.1551 -0.1861 0.3006 -0.8418 -0.5938 1.7803</pose><geometry><cylinder><radius>0.0374</radius><length>0.1766</length></cylinder></geometry></collision><collision name="c_32"><pose>-0.0757 0.4929 0.2685 0.8947 0.4749 -2.9465</pose><geometry><cylinder><radius>0.0318</radius><length>0.3383</length></cylinder></geometry></collision><collision name="c_33"><pose>-0.1043 -0.2097 0.2380 2.3517 0.0187 2.8221</pose><geometry><cylinder><radius>0.0349</radius><length>0.1412</length></cylinder></geometry></collision><collision name="c_34"><pose>-0.1073 0.2238 0.2991 -2.8388 0.2481 2.8592</pose><geometry><cylinder><radius>0.0263</radius><length>0.1884</length></cylinder></geometry></collision><collision name="c_35"><pose>-0.0549 0.2558 0.2329 2.5842 -1.2960 -1.1347</pose><geometry><cylinder><radius>0.0240</radius><length>0.1804</length></cylinder></geometry></collision><collision name="c_36"><pose>-0.0160 -0.1873 0.3256 2.6365 -0.5030 2.4287</pose><geometry><cylinder><radius>0.0354</radius><length>0.1918</length></cylinder></geometry></collision><collision name="c_37"><pose>0.5447 0.0103 1.0061 -2.6329 0.3843 1.0046</pose><geometry><cylinder><radius>0.0772</radius><length>1.8568</length></cylinder></geometry></collision><collision name="c_38"><pose>0.4050 0.3136 0.7535 -3.0664 -0.6352 3.0562</pose><geometry><cylinder><radius>0.0746</radius><length>1.3506</length></cylinder></geometry></collision><collision name="c_39"><pose>0.1993 0.2089 0.0332 0.0000 -0.0000 0.1409</pose><geometry><box><size>0.4144 0.2940 0.0584</size></box></geometry></collision><collision name="c_40"><pose>0.1959 0.2139 0.0915 0.0000 -0.0000 -3.1383</pose><geometry><box><size>0.4151 0.2889 0.0584</size></box></geometry></collision><collision name="c_41"><pose>0.2122 0.2071 0.1499 0.0000 -0.0000 3.0768</pose><geometry><box><size>0.3659 0.2483 0.0584</size></box></geometry></collision><collision name="c_42"><pose>0.2225 0.2245 0.2083 0.0000 -0.0000 2.8932</pose><geometry><box><size>0.2137 0.1323 0.0584</size></box></geometry></collision><collision name="c_43"><pose>0.3381 0.4286 0.6518 -0.6028 0.1093 -1.4740</pose><geometry><cylinder><radius>0.0744</radius><length>1.1696</length></cylinder></geometry></collision><collision name="c_44"><pose>0.4004 -0.3286 0.7892 0.3946 -0.4543 2.3144</pose><geometry><cylinder><radius>0.0717</radius><length>1.4299</length></cylinder></geometry></collision><collision name="c_45"><pose>0.4635 0.1195 0.9046 -2.5808 -0.2729 1.9111</pose><geometry><cylinder><radius>0.0714</radius><length>1.5969</length></cylinder></geometry></collision><collision name="c_46"><pose>0.3827 -0.4290 0.6278 -0.3569 -0.4986 -2.4237</pose><geometry><cylinder><radius>0.0697</radius><length>1.3452</length></cylinder></geometry></collision><collision name="c_47"><pose>0.4928 -0.1266 0.9448 2.5430 0.1668 -1.2840</pose><geometry><cylinder><radius>0.0699</radius><length>1.6969</length></cylinder></geometry></collision><collision name="c_48"><pose>0.0113 -0.5649 0.1462 2.4167 -0.7337 2.3919</pose><geometry><cylinder><radius>0.0228</radius><length>0.2604</length></cylinder></geometry></collision><collision name="c_49"><pose>0.0583 0.3665 0.3174 0.2427 0.8794 1.7896</pose><geometry><cylinder><radius>0.0327</radius><length>0.3422</length></cylinder></geometry></collision><collision name="c_50"><pose>0.0542 -0.4465 0.2440 -2.7555 0.7062 -1.0988</pose><geometry><cylinder><radius>0.0261</radius><length>0.2535</length></cylinder></geometry></collision><collision name="c_51"><pose>0.1036 0.2010 0.4055 0.3655 0.2052 1.9110</pose><geometry><cylinder><radius>0.0325</radius><length>0.2856</length></cylinder></geometry></collision><collision name="c_52"><pose>0.4477 0.2042 0.7357 -2.5616 -0.1648 1.7736</pose><geometry><cylinder><radius>0.0725</radius><length>1.2698</length></cylinder></geometry></collision><collision name="c_53"><pose>0.4612 -0.2412 0.7151 -0.6192 0.0550 -1.5196</pose><geometry><cylinder><radius>0.0731</radius><length>1.2753</length></cylinder></geometry></collision><collision name="c_54"><pose>0.4633 -0.1000 0.7803 2.6505 0.3885 -1.0051</pose><geometry><cylinder><radius>0.0730</radius><length>1.2932</length></cylinder></geometry></collision><collision name="c_55"><pose>0.3932 0.3530 0.5869 2.5837 -0.3283 -2.0986</pose><geometry><cylinder><radius>0.0656</radius><length>1.0253</length></cylinder></geometry></collision><collision name="c_56"><pose>0.0910 0.3414 0.2684 0.9630 -0.6246 -2.7120</pose><geometry><cylinder><radius>0.0129</radius><length>0.3066</length></cylinder></geometry></collision><collision name="c_57"><pose>0.1901 0.3225 0.2369 1.4021 0.3542 2.4461</pose><geometry><cylinder><radius>0.0229</radius><length>0.3239</length></cylinder></geometry></collision><collision name="c_58"><pose>0.3112 -0.2597 0.0294 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1790</radius><length>0.0509</length></cylinder></geometry></collision><collision name="c_59"><pose>0.3118 -0.2641 0.0803 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1847</radius><length>0.0509</length></cylinder></geometry></collision><collision name="c_60"><pose>0.2916 -0.2633 0.1312 0.0000 -0.0000 -0.0695</pose><geometry><box><size>0.3346 0.2350 0.0509</size></box></geometry></collision><collision name="c_61"><pose>0.2788 -0.2745 0.1821 0.0000 -0.0000 2.9886</pose><geometry><box><size>0.1965 0.1230 0.0509</size></box></geometry></collision><collision name="c_62"><pose>0.1604 0.3258 0.2256 -0.7771 0.2946 -2.0903</pose><geometry><box><size>0.2024 0.0695 0.0242</size></box></geometry></collision><collision name="c_63"><pose>0.1535 -0.3371 0.2901 -2.6934 0.7575 -0.6235</pose><geometry><cylinder><radius>0.0218</radius><length>0.2438</length></cylinder></geometry></collision><collision name="c_64"><pose>0.4040 -0.3089 0.5020 -0.5663 0.2117 -1.2751</pose><geometry><cylinder><radius>0.0720</radius><length>0.8021</length></cylinder></geometry></collision><collision name="c_65"><pose>0.4581 -0.1588 0.5712 -0.4831 0.4391 -0.9155</pose><geometry><cylinder><radius>0.0688</radius><length>0.9368</length></cylinder></geometry></collision><collision name="c_66"><pose>0.2833 0.1493 0.2891 -1.3117 -0.6039 -1.3636</pose><geometry><cylinder><radius>0.0381</radius><length>0.3010</length></cylinder></geometry></collision><collision name="c_67"><pose>0.4285 0.3017 0.5301 2.5395 -0.2210 -1.8574</pose><geometry><cylinder><radius>0.0667</radius><length>0.8277</length></cylinder></geometry></collision><collision name="c_68"><pose>0.4738 0.0557 0.7633 0.5353 0.1510 1.3558</pose><geometry><cylinder><radius>0.0509</radius><length>1.2178</length></cylinder></geometry></collision><collision name="c_69"><pose>0.4325 0.1461 0.5705 0.5735 -0.0854 1.6892</pose><geometry><cylinder><radius>0.0656</radius><length>0.8800</length></cylinder></geometry></collision><collision name="c_70"><pose>0.4502 0.0104 0.6280 -0.6216 -0.0570 -1.6085</pose><geometry><cylinder><radius>0.0636</radius><length>0.9263</length></cylinder></geometry></collision><collision name="c_71"><pose>0.2563 0.1188 0.2338 -1.0740 -0.6815 -1.3000</pose><geometry><cylinder><radius>0.0310</radius><length>0.1438</length></cylinder></geometry></collision><collision name="c_72"><pose>0.3016 0.0191 0.2504 0.7214 1.1161 1.0245</pose><geometry><cylinder><radius>0.0262</radius><length>0.2257</length></cylinder></geometry></collision><collision name="c_73"><pose>0.2580 -0.2121 0.2110 0.2115 1.4102 -0.8577</pose><geometry><cylinder><radius>0.0326</radius><length>0.2043</length></cylinder></geometry></collision><collision name="c_74"><pose>0.2993 0.0759 0.2192 -1.2722 -1.0566 -1.4475</pose><geometry><cylinder><radius>0.0297</radius><length>0.1567</length></cylinder></geometry></collision><collision name="c_75"><pose>0.3578 0.2960 0.2991 -0.7479 0.7196 -0.6124</pose><geometry><cylinder><radius>0.0208</radius><length>0.3264</length></cylinder></geometry></collision><collision name="c_76"><pose>0.3695 -0.1037 0.3223 -0.0564 -0.7553 2.8665</pose><geometry><cylinder><radius>0.0364</radius><length>0.3166</length></cylinder></geometry></collision><collision name="c_77"><pose>0.3447 -0.2232 0.2278 2.0746 -0.5177 -2.5647</pose><geometry><cylinder><radius>0.0323</radius><length>0.1694</length></cylinder></geometry></collision><collision name="c_78"><pose>0.5469 -0.2519 0.2025 -1.2635 -0.2779 -2.1456</pose><geometry><cylinder><radius>0.0335</radius><length>0.2269</length></cylinder></geometry></collision><collision name="c_79"><pose>0.6216 -0.1912 0.2096 2.0681 0.5625 -1.2346</pose><geometry><cylinder><radius>0.0331</radius><length>0.3229</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>
@@ -56,9 +50,9 @@
           </mesh>
         </geometry>
         <material>
-          <ambient>0.280 0.640 0.736 1</ambient>
-          <diffuse>0.350 0.800 0.920 1</diffuse>
-          <emissive>0.105 0.240 0.276 1</emissive>
+          <ambient>0.464 0.440 0.720 1</ambient>
+          <diffuse>0.580 0.550 0.900 1</diffuse>
+          <emissive>0.174 0.165 0.270 1</emissive>
           <specular>0.05 0.05 0.05 1</specular>
         </material>
         <transparency>0.2</transparency>
@@ -70,65 +64,9 @@
           </mesh>
         </geometry>
         <material>
-          <ambient>0.224 0.360 0.760 1</ambient>
-          <diffuse>0.280 0.450 0.950 1</diffuse>
-          <emissive>0.084 0.135 0.285 1</emissive>
-          <specular>0.05 0.05 0.05 1</specular>
-        </material>
-        <transparency>0.2</transparency>
-      </visual>
-      <visual name="v5">
-        <geometry>
-          <mesh>
-            <uri>model://crystal_cluster_5/meshes/visual_5.stl</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.464 0.288 0.640 1</ambient>
-          <diffuse>0.580 0.360 0.800 1</diffuse>
-          <emissive>0.174 0.108 0.240 1</emissive>
-          <specular>0.05 0.05 0.05 1</specular>
-        </material>
-        <transparency>0.2</transparency>
-      </visual>
-      <visual name="v6">
-        <geometry>
-          <mesh>
-            <uri>model://crystal_cluster_5/meshes/visual_6.stl</uri>
-          </mesh>
-        </geometry>
-        <material>
           <ambient>0.544 0.528 0.760 1</ambient>
           <diffuse>0.680 0.660 0.950 1</diffuse>
           <emissive>0.204 0.198 0.285 1</emissive>
-          <specular>0.05 0.05 0.05 1</specular>
-        </material>
-        <transparency>0.2</transparency>
-      </visual>
-      <visual name="v7">
-        <geometry>
-          <mesh>
-            <uri>model://crystal_cluster_5/meshes/visual_7.stl</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.320 0.240 0.688 1</ambient>
-          <diffuse>0.400 0.300 0.860 1</diffuse>
-          <emissive>0.120 0.090 0.258 1</emissive>
-          <specular>0.05 0.05 0.05 1</specular>
-        </material>
-        <transparency>0.2</transparency>
-      </visual>
-      <visual name="v8">
-        <geometry>
-          <mesh>
-            <uri>model://crystal_cluster_5/meshes/visual_8.stl</uri>
-          </mesh>
-        </geometry>
-        <material>
-          <ambient>0.760 0.448 0.576 1</ambient>
-          <diffuse>0.950 0.560 0.720 1</diffuse>
-          <emissive>0.285 0.168 0.216 1</emissive>
           <specular>0.05 0.05 0.05 1</specular>
         </material>
         <transparency>0.2</transparency>

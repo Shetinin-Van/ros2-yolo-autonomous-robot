@@ -3,13 +3,7 @@
   <model name="stalagmite_2">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://stalagmite_2/meshes/p0.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c0_0"><pose>0.0009 0.0150 0.0543 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1718</radius><length>0.1137</length></cylinder></geometry></collision><collision name="c0_1"><pose>-0.0025 0.0083 0.1680 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1505</radius><length>0.1137</length></cylinder></geometry></collision><collision name="c0_2"><pose>-0.0008 0.0021 0.2817 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1198</radius><length>0.1137</length></cylinder></geometry></collision><collision name="c0_3"><pose>-0.0017 -0.0064 0.3955 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.0855</radius><length>0.1137</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>

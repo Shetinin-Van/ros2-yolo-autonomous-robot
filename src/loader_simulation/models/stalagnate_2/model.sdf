@@ -3,13 +3,7 @@
   <model name="stalagnate_2">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://stalagnate_2/meshes/p0.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c0_0"><pose>0.0601 0.0022 1.2593 -3.0884 0.0101 1.6506</pose><geometry><cylinder><radius>0.3259</radius><length>2.5676</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>

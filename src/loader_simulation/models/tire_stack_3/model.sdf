@@ -4,7 +4,7 @@
     <static>false</static>
     <link name="link">
       <inertial>
-        <pose>0 0 0.307 0 0 0</pose>
+        <pose>0 0 0.2925 0 0 0</pose>
         <mass>27.0</mass>
         <inertia>
           <ixx>1.5422</ixx>
@@ -16,11 +16,11 @@
         </inertia>
       </inertial>
       <collision name="c0">
-        <pose>0.0000 0.0000 0.3075 0 0 0</pose>
+        <pose>0.0000 0.0000 0.2925 0 0 0</pose>
         <geometry>
           <cylinder>
             <radius>0.3200</radius>
-            <length>0.6150</length>
+            <length>0.5850</length>
           </cylinder>
         </geometry>
       </collision>

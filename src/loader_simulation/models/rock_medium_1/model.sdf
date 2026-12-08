@@ -3,13 +3,7 @@
   <model name="rock_medium_1">
     <static>true</static>
     <link name="link">
-      <collision name="c0">
-        <geometry>
-          <mesh>
-            <uri>model://rock_medium_1/meshes/body.stl</uri>
-          </mesh>
-        </geometry>
-      </collision>
+      <collision name="c0_0"><pose>0.0252 -0.0070 0.0419 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.3592</radius><length>0.0737</length></cylinder></geometry></collision><collision name="c0_1"><pose>0.0119 -0.0182 0.1156 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.4227</radius><length>0.0737</length></cylinder></geometry></collision><collision name="c0_2"><pose>0.0075 -0.0114 0.1893 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.4104</radius><length>0.0737</length></cylinder></geometry></collision><collision name="c0_3"><pose>0.0241 0.0003 0.2631 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.2529</radius><length>0.0737</length></cylinder></geometry></collision>
       <visual name="v0">
         <geometry>
           <mesh>

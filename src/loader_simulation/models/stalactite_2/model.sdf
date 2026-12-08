@@ -3,7 +3,7 @@
   <model name="stalactite_2">
     <static>true</static>
     <link name="link">
-      <collision name="c0"><geometry><mesh><uri>model://stalactite_2/meshes/p0.stl</uri></mesh></geometry></collision>
+      <collision name="c0_0"><pose>-0.0038 0.0123 -0.4835 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.0359</radius><length>0.1389</length></cylinder></geometry></collision><collision name="c0_1"><pose>-0.0013 0.0068 -0.3446 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.0645</radius><length>0.1389</length></cylinder></geometry></collision><collision name="c0_2"><pose>-0.0028 0.0007 -0.2058 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.0936</radius><length>0.1389</length></cylinder></geometry></collision><collision name="c0_3"><pose>0.0020 -0.0054 -0.0669 0.0000 -0.0000 0.0000</pose><geometry><cylinder><radius>0.1163</radius><length>0.1389</length></cylinder></geometry></collision>
       <visual name="p0"><pose>0.0000 0.0000 0.0000 0 0 0.0000</pose><geometry><mesh><uri>model://stalactite_2/meshes/p0.stl</uri></mesh></geometry><material><ambient>0.640 0.608 0.544 1</ambient><diffuse>0.800 0.760 0.680 1</diffuse><specular>0.05 0.05 0.05 1</specular></material></visual>
     </link>
   </model>
