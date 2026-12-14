@@ -13,7 +13,7 @@
   <link name="base_footprint"/>
   <link name="base_link">
     <inertial>
-      <origin xyz="-0.25917 0.000379 0.39671" rpy="0 0 0"/>
+      <origin xyz="-0.30 0.000379 0.52" rpy="0 0 0"/>
       <mass value="733.3"/>
       <inertia ixx="181.631112" ixy="-0.033093" ixz="-17.152335" iyy="205.890158" iyz="-0.197839" izz="196.564163"/>
     </inertial>
@@ -37,7 +37,12 @@
       <geometry><mesh filename="package://loader_description/meshes/visual/cab_base.dae"/></geometry>
       <material name="steel"/>
     </visual>
-    <visual name="rear_hinge_lugs">
+    <visual name="camera_roof_fairing">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="package://loader_description/meshes/visual/camera_roof_fairing.dae"/></geometry>
+      <material name="cab_green"/>
+    </visual>
+<visual name="rear_hinge_lugs">
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/rear_hinge_lugs.dae"/></geometry>
       <material name="frame_green"/>
@@ -48,12 +53,12 @@
       <material name="steel"/>
     </visual>
     <visual name="fender_rr">
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="-0.06 -0.073536 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/fender_rr.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <visual name="fender_rl">
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="-0.06 0.073536 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/fender_rl.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
@@ -62,10 +67,18 @@
       <geometry><mesh filename="package://loader_description/meshes/collision/rear_frame_collision.stl"/></geometry>
     </collision>
     <collision name="cab_collision">
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/collision/cab_collision.stl"/></geometry>
+      <origin xyz="0.103 0 1.21" rpy="0 0 0"/>
+      <geometry><box size="0.58 0.80 0.22"/></geometry>
     </collision>
-  </link>
+    <collision name="cab_upper_collision">
+      <origin xyz="0.141 0 1.575" rpy="0 0 0"/>
+      <geometry><box size="0.63 0.872 0.51"/></geometry>
+    </collision>
+    <collision name="cab_roof_collision">
+      <origin xyz="0.165 0 1.902" rpy="0 0.1602 0"/>
+      <geometry><box size="0.58 0.872 0.04"/></geometry>
+    </collision>
+</link>
   <link name="front_frame">
     <inertial>
       <origin xyz="0.596638 -0 0.087463" rpy="0 0 0"/>
@@ -93,12 +106,12 @@
       <material name="steel"/>
     </visual>
     <visual name="fender_fr">
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="0.06 -0.227136 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/fender_fr.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
     <visual name="fender_fl">
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="0.06 0.227136 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/fender_fl.dae"/></geometry>
       <material name="fender_black"/>
     </visual>
@@ -178,33 +191,33 @@
       <inertia ixx="22.253709" ixy="0" ixz="2.521116" iyy="11.082974" iyz="0" izz="31.256485"/>
     </inertial>
     <visual name="left_lift_arm">
-      <origin xyz="0 0.51456 0" rpy="0 0 0"/>
+      <origin xyz="0 0.77376 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/left_lift_arm.dae"/></geometry>
       <material name="arm_dark"/>
     </visual>
     <visual name="right_lift_arm">
-      <origin xyz="0 -0.51456 0" rpy="0 0 0"/>
+      <origin xyz="0 -0.77376 0" rpy="0 0 0"/>
       <geometry><mesh filename="package://loader_description/meshes/visual/right_lift_arm.dae"/></geometry>
       <material name="arm_dark"/>
     </visual>
-    <collision name="left_col0"><origin xyz="0 0.51456 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_left_col0.stl"/></geometry></collision>
-    <collision name="left_col1"><origin xyz="0 0.51456 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_left_col1.stl"/></geometry></collision>
-    <collision name="right_col0"><origin xyz="0 -0.51456 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_right_col0.stl"/></geometry></collision>
-    <collision name="right_col1"><origin xyz="0 -0.51456 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_right_col1.stl"/></geometry></collision>
+    <collision name="left_col0"><origin xyz="0 0.77116 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_left_col0.stl"/></geometry></collision>
+    <collision name="left_col1"><origin xyz="0 0.77116 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_left_col1.stl"/></geometry></collision>
+    <collision name="right_col0"><origin xyz="0 -0.77116 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_right_col0.stl"/></geometry></collision>
+    <collision name="right_col1"><origin xyz="0 -0.77116 0" rpy="0 0 0"/><geometry><mesh filename="package://loader_description/meshes/collision/lift_arm_right_col1.stl"/></geometry></collision>
   </link>
   <joint name="lift_arm_joint" type="revolute">
     <parent link="front_frame"/>
     <child link="lift_arm_link"/>
-    <origin xyz="0.51932 0 0.331346" rpy="0 0 0"/>
+    <origin xyz="0.41932 0 0.331346" rpy="0 0 0"/>
     <axis xyz="0 -1 0"/>
     <limit lower="-0.2116" upper="0.7854" effort="80000" velocity="0.4"/>
     <dynamics damping="1.0" friction="0.5"/>
   </joint>
   <link name="bucket_link">
     <inertial>
-      <origin xyz="0.087019 0 0.017301" rpy="0 0 0"/>
+      <origin xyz="0.052019 0 0.017301" rpy="0 0 0"/>
       <mass value="90"/>
-      <inertia ixx="16.87453" ixy="0" ixz="0.200919" iyy="1.011092" iyz="0" izz="17.013005"/>
+      <inertia ixx="20.4181813" ixy="0" ixz="0.200919" iyy="1.011092" iyz="0" izz="20.5853361"/>
     </inertial>
     <visual name="bucket">
       <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -267,7 +280,7 @@
   <joint name="wheel_01_joint" type="continuous">
     <parent link="front_frame"/>
     <child link="wheel_01_link"/>
-    <origin xyz="0.5428 0.572864 -0.093722" rpy="0 0 0"/>
+    <origin xyz="0.6028 0.8 -0.093722" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
     <limit effort="600" velocity="12"/>
     <dynamics damping="1.0" friction="0.5"/>
@@ -275,7 +288,7 @@
   <joint name="wheel_02_joint" type="continuous">
     <parent link="front_frame"/>
     <child link="wheel_02_link"/>
-    <origin xyz="0.5428 -0.572864 -0.093722" rpy="0 0 0"/>
+    <origin xyz="0.6028 -0.8 -0.093722" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
     <limit effort="600" velocity="12"/>
     <dynamics damping="1.0" friction="0.5"/>
@@ -283,7 +296,7 @@
   <joint name="wheel_03_joint" type="continuous">
     <parent link="base_link"/>
     <child link="wheel_03_link"/>
-    <origin xyz="0 0.726464 0" rpy="0 0 0"/>
+    <origin xyz="-0.06 0.8 0" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
     <limit effort="600" velocity="12"/>
     <dynamics damping="1.0" friction="0.5"/>
@@ -291,7 +304,7 @@
   <joint name="wheel_04_joint" type="continuous">
     <parent link="base_link"/>
     <child link="wheel_04_link"/>
-    <origin xyz="0 -0.726464 0" rpy="0 0 0"/>
+    <origin xyz="-0.06 -0.8 0" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
     <limit effort="600" velocity="12"/>
     <dynamics damping="1.0" friction="0.5"/>
@@ -299,7 +312,7 @@
   <joint name="bucket_joint" type="revolute">
     <parent link="lift_arm_link"/>
     <child link="bucket_link"/>
-    <origin xyz="1.223675 0 -0.264192" rpy="0 0 0"/>
+    <origin xyz="1.2555 0 -0.264192" rpy="0 0 0"/>
     <axis xyz="0 -1 0"/>
     <limit lower="-0.8727" upper="0.6" effort="25000" velocity="0.6"/>
     <dynamics damping="1.0" friction="0.5"/>
@@ -307,7 +320,7 @@
   <joint name="camera_joint" type="fixed">
     <parent link="base_link"/>
     <child link="camera_link"/>
-    <origin xyz="0.15118 0 1.256902" rpy="0 0 0"/>
+    <origin xyz="0.52 0 1.92" rpy="0 0.2 0"/>
   </joint>
   <joint name="camera_optical_joint" type="fixed">
     <parent link="camera_link"/>
@@ -329,14 +342,14 @@
     </visual>
     <visual name="lidar_mount">
       <origin xyz="0 0 0" rpy="0 0 0"/>
-      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_mount.dae"/></geometry>
+      <geometry><mesh filename="package://loader_description/meshes/visual/lidar_mount_round.dae"/></geometry>
       <material name="steel"/>
     </visual>
   </link>
   <joint name="lidar_joint" type="fixed">
     <parent link="base_link"/>
     <child link="lidar_link"/>
-    <origin xyz="-0.15 0 1.375" rpy="0 0 0"/>
+    <origin xyz="-0.05 0 2.154" rpy="0 0 0"/>
   </joint>
   <link name="imu_link">
     <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="0.05"/><inertia ixx="0.00001" ixy="0" ixz="0" iyy="0.00001" iyz="0" izz="0.00001"/></inertial>

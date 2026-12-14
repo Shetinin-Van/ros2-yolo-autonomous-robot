@@ -7,6 +7,14 @@
     </include>
 
     <include>
+      <uri>model://arena_walls</uri>
+    </include>
+
+    <include>
+      <uri>model://zone_walls</uri>
+    </include>
+    
+    <include>
       <uri>model://sun</uri>
     </include>
 
